@@ -171,6 +171,118 @@ export const RECIPES = [
     ]
   },
   {
+    id: 'bauernbrot-mit-lutz-geissler',
+    name: 'Bauernbrot mit Lutz Geissler',
+    totalShort: '~17 Std',
+    subtitle: 'Rustikales Roggenmischbrot 80/20 mit Brühstück und zwei Vorteigen – Marcel Paa',
+    source: {
+      url: 'https://www.marcelpaa.com/rezepte/bauernbrot-mit-lutz-geissler/',
+      title: 'Bauernbrot mit Lutz Geissler – Marcel Paa'
+    },
+    idealFinish: { hour: 10, minute: 0 },
+    steps: [
+      {
+        title: 'Brühstück ansetzen',
+        dur: 5,
+        kind: 'prep',
+        desc: 'Wasser aufkochen, Altbrot mit dem Salz in eine Schüssel geben, mit dem heissen Wasser übergiessen und zudecken.',
+        ingredients: [
+          { amount: 9.9, unit: 'g', name: 'Salz' },
+          { amount: 25.4, unit: 'g', name: 'Altbrot' },
+          { amount: 87.7, unit: 'g', name: 'Wasser', note: 'aufgekocht' }
+        ]
+      },
+      {
+        title: 'Sauerteig-Vorteig ansetzen',
+        dur: 5,
+        kind: 'prep',
+        desc: 'Alle Zutaten zu einem weichen Teig verkneten und zudecken.',
+        ingredients: [
+          { amount: 2.9, unit: 'g', name: 'Salz' },
+          { amount: 146.1, unit: 'g', name: 'Wasser', note: 'ca. 50 °C warm' },
+          { amount: 146.1, unit: 'g', name: 'Roggenmehl dunkel', note: 'Type 1150' },
+          { amount: 29.2, unit: 'g', name: 'Sauerteig' }
+        ]
+      },
+      {
+        title: 'Vorteig ansetzen',
+        dur: 5,
+        kind: 'prep',
+        desc: 'Alle Zutaten klumpenfrei zu einem weichen Teig kneten und zudecken.',
+        ingredients: [
+          { amount: 116.9, unit: 'g', name: 'Ruchmehl', note: 'Weizenmehl Type 1050' },
+          { amount: 0.15, unit: 'g', name: 'Frischhefe' },
+          { amount: 81.8, unit: 'g', name: 'Wasser', note: 'ca. 20 °C warm' }
+        ]
+      },
+      {
+        title: 'Vorteige reifen lassen',
+        dur: 720,
+        min: 720,
+        max: 960,
+        step: 30,
+        kind: 'rise',
+        sleep: true,
+        desc: 'Brühstück, Sauerteig-Vorteig und Vorteig zugedeckt ca. 12 Std. bei 20 °C reifen lassen.'
+      },
+      {
+        title: 'Hauptteig kneten',
+        dur: 10,
+        kind: 'prep',
+        desc: 'Alle Zutaten in der Küchenmaschine 1–2 Min. auf kleiner Stufe ankneten, dann auf höherer Stufe ca. 5 Min. kneten.',
+        ingredients: [
+          { amount: 192.9, unit: 'g', name: 'Wasser', note: 'ca. 55 °C warm' },
+          { name: 'Brühstück' },
+          { amount: 306.9, unit: 'g', name: 'Roggenmehl dunkel', note: 'Type 1150' },
+          { name: 'Sauerteig-Vorteig' },
+          { name: 'Vorteig' }
+        ]
+      },
+      {
+        title: 'Stockgare',
+        dur: 60,
+        min: 60,
+        max: 120,
+        step: 15,
+        kind: 'rise',
+        desc: 'Teig zugedeckt bei Raumtemperatur gären lassen.'
+      },
+      {
+        title: 'Teilen & formen',
+        dur: 10,
+        kind: 'prep',
+        desc: 'Sehr weichen Teig auf gut bemehlter Fläche halbieren, rund formen und mit dem Schluss nach unten in zwei bemehlte, mit Bezug ausgelegte Gärkörbe legen.'
+      },
+      {
+        title: 'Stückgare',
+        dur: 90,
+        min: 90,
+        max: 150,
+        step: 15,
+        kind: 'rise',
+        desc: 'Teiglinge zugedeckt bei Raumtemperatur gären lassen.'
+      },
+      {
+        title: 'Nachmehlen',
+        dur: 5,
+        kind: 'prep',
+        desc: 'Teigoberfläche nachmehlen und das Mehl verstreichen.'
+      },
+      {
+        title: 'Offen ruhen',
+        dur: 60,
+        kind: 'rise',
+        desc: 'Teiglinge offen 1 Std. ruhen lassen.'
+      },
+      {
+        title: 'Backen',
+        dur: 65,
+        kind: 'bake',
+        desc: 'Ofen auf 250 °C O/U vorheizen, Teiglinge auf ein Blech mit Backpapier stürzen und mit Wasser besprühen, auf 230 °C reduzieren, 5 Min. anbacken, dann bedampfen und ca. 60 Min. backen; idealerweise einen Tag durchreifen lassen.'
+      }
+    ]
+  },
+  {
     id: 'dinkel-roggen-vollkornbrot',
     name: 'Dinkel-Roggen Vollkornbrot',
     totalShort: '~18 Std',
