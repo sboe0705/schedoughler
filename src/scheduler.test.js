@@ -33,8 +33,8 @@ import {
 const FINISH = new Date('2025-01-15T10:00:00')
 
 describe('RECIPES', () => {
-  it('exports 30 recipes', () => {
-    expect(RECIPES).toHaveLength(30)
+  it('exports 18 recipes', () => {
+    expect(RECIPES).toHaveLength(18)
   })
 
   it('every recipe has required fields', () => {
@@ -154,12 +154,12 @@ describe('defaultFinishTime', () => {
   })
 
   it('rolls forward a day when today\'s slot has already passed', () => {
-    const recipe = RECIPES.find(r => r.id === 'guinness-brot') // ~18h, idealFinish 10:30
-    const now = new Date(2026, 6, 15, 13, 0, 0, 0) // Wed 13:00, just past today's 10:30 slot
+    const recipe = RECIPES.find(r => r.id === 'lievito-madre-broetchen') // ~13h, idealFinish 09:15
+    const now = new Date(2026, 6, 15, 13, 0, 0, 0) // Wed 13:00, just past today's 09:15 slot
     const result = defaultFinishTime(recipe, now)
     expect(result.getDate()).toBe(now.getDate() + 1)
-    expect(result.getHours()).toBe(10)
-    expect(result.getMinutes()).toBe(30)
+    expect(result.getHours()).toBe(9)
+    expect(result.getMinutes()).toBe(15)
   })
 
   it('rolls forward multiple days for a very long recipe', () => {
@@ -307,7 +307,7 @@ describe('rangeLabel', () => {
   })
 
   it('formats minute ranges', () => {
-    const step = RECIPES.find(r => r.id === 'guinness-brot').steps[6] // Guinness Brot Stückgare: 40–50 min
+    const step = RECIPES.find(r => r.id === '4-stunden-saatenbrot-mit-karotten').steps[3] // Stückgare: 40–50 min
     expect(rangeLabel(step)).toBe('40–50 Min')
   })
 })
