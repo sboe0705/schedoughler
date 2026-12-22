@@ -104,6 +104,48 @@ export const RECIPES = [
     ]
   },
   {
+    id: 'alex-bauernbrot',
+    name: 'Alex\' Bauernbrot',
+    totalShort: '~9 Std',
+    subtitle: 'Dinkel-Roggen-Vollkornbrot mit Sauerteig, Buttermilch und Brotgewürz – vom Hennererhof',
+    idealFinish: { hour: 17, minute: 30 },
+    steps: [
+      {
+        title: 'Teig mischen & kneten',
+        dur: 15,
+        kind: 'prep',
+        desc: 'Alle Zutaten in eine Schüssel geben, vermischen und 8 Min. kneten.',
+        ingredients: [
+          { amount: 330, unit: 'g', name: 'Dinkelvollkornmehl' },
+          { amount: 170, unit: 'g', name: 'Roggenvollkornmehl' },
+          { amount: 17, unit: 'g', name: 'Salz' },
+          { amount: 1, unit: 'TL', name: 'Brotgewürz' },
+          { amount: 125, unit: 'g', name: 'Buttermilch' },
+          { amount: 175, unit: 'g', name: 'Wasser' },
+          { amount: 275, unit: 'g', name: 'Sauerteig' }
+        ]
+      },
+      {
+        title: 'Teig gehen lassen',
+        dur: 480,
+        kind: 'rise',
+        desc: 'Teig zugedeckt 8 Std. gehen lassen.'
+      },
+      {
+        title: 'Formen',
+        dur: 10,
+        kind: 'prep',
+        desc: 'Teig zu einem Brotlaib formen.'
+      },
+      {
+        title: 'Backen',
+        dur: 45,
+        kind: 'bake',
+        desc: 'Ofen auf 270 °C vorheizen, eine Schale mit Wasser hineinstellen, den Laib einschieben und 45 Min. bei 200 °C Umluft backen (alternativ 1 Std. bei Ober-/Unterhitze).'
+      }
+    ]
+  },
+  {
     id: 'alltags-roggenmischbrot-80-20',
     name: 'Alltags-Roggenmischbrot 80/20',
     totalShort: '~29 Std',
