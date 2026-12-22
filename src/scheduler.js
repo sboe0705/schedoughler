@@ -128,8 +128,11 @@ export const RECIPES = [
       {
         title: 'Teig gehen lassen',
         dur: 480,
+        min: 420,
+        max: 600,
+        step: 30,
         kind: 'rise',
-        desc: 'Teig zugedeckt 8 Std. gehen lassen.'
+        desc: 'Teig zugedeckt ca. 8 Std. (7–10 Std.) gehen lassen.'
       },
       {
         title: 'Formen',
