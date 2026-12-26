@@ -149,6 +149,75 @@ export const RECIPES = [
     ]
   },
   {
+    id: 'buttertoast',
+    name: 'Buttertoast',
+    totalShort: '~24 Std',
+    subtitle: 'Feines Toastbrot mit Butter und Vollmilch, über Nacht im Kühlschrank gereift – Marcel Paa',
+    source: { url: 'https://www.marcelpaa.com/rezepte/buttertoast/', title: 'Marcel Paa – Toastbrot - Buttertoast' },
+    idealFinish: { hour: 18, minute: 0 },
+    steps: [
+      {
+        title: 'Teig kneten',
+        dur: 15,
+        kind: 'prep',
+        desc: 'Alle Zutaten, mit der Flüssigkeit beginnend, in die Küchenmaschine geben und 2–3 Min. auf kleiner Stufe, dann 10–12 Min. auf höherer Stufe kneten, bis der Teig die Fensterprobe besteht.',
+        ingredients: [
+          { amount: 240, unit: 'g', name: 'Vollmilch' },
+          { amount: 5, unit: 'g', name: 'Sauerteig', note: 'optional' },
+          { amount: 8, unit: 'g', name: 'Frischhefe' },
+          { amount: 6, unit: 'g', name: 'Zucker' },
+          { amount: 10, unit: 'g', name: 'Salz' },
+          { amount: 75, unit: 'g', name: 'Butter', note: 'weich' },
+          { amount: 1, name: 'Ei' },
+          { amount: 460, unit: 'g', name: 'Weissmehl', note: 'Weizenmehl Type 550' }
+        ]
+      },
+      {
+        title: 'Stockgare',
+        dur: 30,
+        kind: 'rise',
+        desc: 'Den Teig zugedeckt bei Raumtemperatur ruhen lassen.'
+      },
+      {
+        title: 'Formen',
+        dur: 15,
+        kind: 'prep',
+        desc: 'Den Teig auf wenig Mehl locker nach hinten ziehen, die Enden einklappen, die Luft herausschlagen und einen Strang rollen, bis der Schluss gut verschlossen ist; in die gut eingefettete Toastbrotform (30 × 9,5 × 7 cm, auch den Deckel fetten) legen, mit den Fäusten bis in die Ecken drücken und die Form schliessen.'
+      },
+      {
+        title: 'Stückgare',
+        dur: 25,
+        min: 20,
+        max: 30,
+        step: 5,
+        kind: 'rise',
+        desc: 'Die geschlossene Form bei Raumtemperatur stehen lassen.'
+      },
+      {
+        title: 'Kühlschrankgare',
+        dur: 1260,
+        min: 1080,
+        max: 1440,
+        step: 30,
+        kind: 'cold',
+        sleep: true,
+        desc: 'Den Teig in der geschlossenen Form 18–24 Std. im Kühlschrank reifen lassen.'
+      },
+      {
+        title: 'Akklimatisieren',
+        dur: 30,
+        kind: 'rise',
+        desc: 'Die Form aus dem Kühlschrank nehmen und bei Raumtemperatur stehen lassen.'
+      },
+      {
+        title: 'Backen',
+        dur: 50,
+        kind: 'bake',
+        desc: 'Ofen mit einem leeren Blech in der unteren Hälfte auf 230 °C Ober-/Unterhitze vorheizen, dann die Form einschieben, 1–2 dl Wasser ins Blech geben und 20 Min. backen; das Blech entfernen und weitere 25–30 Min. fertig backen. Sofort ausformen und auf einem Gitter auskühlen lassen.'
+      }
+    ]
+  },
+  {
     id: 'express-semmel',
     name: 'Express-Semmel',
     totalShort: '~2 Std',
