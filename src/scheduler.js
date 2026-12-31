@@ -366,7 +366,7 @@ export const RECIPES = [
       url: 'https://www.marcelpaa.com/rezepte/helle-sauerteigbroetchen-ohne-kneten/',
       title: 'Helle Sauerteigbrötchen ohne kneten – Marcel Paa'
     },
-    idealFinish: { hour: 8, minute: 30 },
+    idealFinish: { hour: 7, minute: 0 },
     steps: [
       {
         title: 'Teig mischen',
