@@ -33,8 +33,8 @@ import {
 const FINISH = new Date('2025-01-15T10:00:00')
 
 describe('RECIPES', () => {
-  it('exports 19 recipes', () => {
-    expect(RECIPES).toHaveLength(19)
+  it('exports 20 recipes', () => {
+    expect(RECIPES).toHaveLength(20)
   })
 
   it('every recipe has required fields', () => {

@@ -358,6 +358,62 @@ export const RECIPES = [
     ]
   },
   {
+    id: 'helle-sauerteigbroetchen',
+    name: 'Helle Sauerteigbrötchen',
+    totalShort: '~12,5 Std',
+    subtitle: 'Knetfreie Sauerteigbrötchen über Nacht, ganz ohne Hefe – Marcel Paa',
+    source: {
+      url: 'https://www.marcelpaa.com/rezepte/helle-sauerteigbroetchen-ohne-kneten/',
+      title: 'Helle Sauerteigbrötchen ohne kneten – Marcel Paa'
+    },
+    idealFinish: { hour: 8, minute: 30 },
+    steps: [
+      {
+        title: 'Teig mischen',
+        dur: 10,
+        kind: 'prep',
+        desc: 'Sauerteig mit dem Salz im warmen Wasser auflösen, dann das Mehl zugeben und alles vermengen, bis keine Mehlnester mehr sichtbar sind.',
+        ingredients: [
+          { amount: 375, unit: 'g', name: 'Wasser', note: 'ca. 30 °C warm' },
+          { amount: 12, unit: 'g', name: 'Salz' },
+          { amount: 40, unit: 'g', name: 'Sauerteig' },
+          { amount: 500, unit: 'g', name: 'Weissmehl', note: 'Weizenmehl Type 550 oder 1050' }
+        ]
+      },
+      {
+        title: 'Anfangsgare mit Dehnen & Falten',
+        dur: 90,
+        kind: 'rise',
+        desc: 'Teig zugedeckt 90 Min. bei Raumtemperatur gären lassen und in dieser Zeit dreimal im Abstand von 30 Min. dehnen und falten.'
+      },
+      {
+        title: 'Übernachtgare',
+        dur: 600,
+        min: 480,
+        max: 720,
+        step: 30,
+        kind: 'rise',
+        sleep: true,
+        desc: 'Teig zugedeckt 8–12 Std. bei Raumtemperatur gären lassen.'
+      },
+      {
+        title: 'Formen',
+        dur: 15,
+        kind: 'prep',
+        desc: 'Arbeitsfläche mit Saaten bestreuen, Teig vorsichtig daraufstürzen, auch oben mit Saaten bestreuen, mit feuchten Händen schonend zu einem Rechteck formen, 8 gleichmässige Stücke abstechen und mit Abstand auf Backpapier legen.',
+        ingredients: [
+          { name: 'Saatenmix', note: 'z. B. Sesam, Leinsamen, Chiasamen' }
+        ]
+      },
+      {
+        title: 'Backen',
+        dur: 28,
+        kind: 'bake',
+        desc: 'Ofen mit Backstahl in der unteren Hälfte auf 250 °C O/U vorheizen, Teiglinge auf den heissen Stahl schieben, bedampfen und auf 220 °C reduzieren; nach 10 Min. die Ofentür kurz öffnen, damit der Dampf entweicht, insgesamt 25–30 Min. backen und auf einem Gitter auskühlen lassen.'
+      }
+    ]
+  },
+  {
     id: 'lievito-madre-broetchen',
     name: 'Lievito Madre Brötchen',
     totalShort: '~13 Std',
